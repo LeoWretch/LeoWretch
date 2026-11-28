@@ -1,6 +1,4 @@
 
-
-
 <!-- Pixel Art Video Banner -->
 <p align="center">
   <img
@@ -9,7 +7,6 @@
     alt="Pixel Art Room"
   />
 </p>
-
 
 <!-- ================= TYPING ANIMATION ================= -->
 
@@ -24,8 +21,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=LeoWretch&label=Profile%20Views&color=00d9ff&style=flat"/>
 </p>
-
-
 
 <!-- ================= ABOUT ME + PIKACHU ================= -->
 
@@ -53,6 +48,18 @@ src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3
 </tr>
 </table>
 
+<!-- ================= CONNECT WITH ME ================= -->
+
+<h2 align="left">🌐 Connect With Me</h2>
+
+<p align="left">
+  <a href="https://github.com/LeoWretch">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sounak-ghosh-73b224299/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 <!-- ================= TECH STACK ================= -->
 
@@ -82,19 +89,6 @@ src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3
 </p>
 
 ---
-
-<!-- ================= CONNECT WITH ME ================= -->
-
-<h2 align="left">🌐 Connect With Me</h2>
-
-<p align="left">
-  <a href="https://github.com/LeoWretch">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sounak-ghosh-73b224299/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
 
 ---
 
