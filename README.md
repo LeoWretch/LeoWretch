@@ -1,9 +1,13 @@
- 
-<!-- ================= PIXEL ART BANNER ================= -->
 
+
+<!-- Pixel Art Video Banner -->
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c73a3591-6c22-4132-b8d9-d1f78277c5e1" width="100%" alt="Pixel Art Workspace"/>
+  <video src="https://github.com/user-attachments/assets/c73a3591-6c22-4132-b8d9-d1f78277c5e1"
+         controls
+         width="100%">
+  </video>
 </p>
+
 
 <!-- ================= TYPING ANIMATION ================= -->
 
