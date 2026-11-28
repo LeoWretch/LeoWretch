@@ -25,33 +25,36 @@
   <img src="https://komarev.com/ghpvc/?username=LeoWretch&label=Profile%20Views&color=00d9ff&style=flat"/>
 </p>
 
-<!-- ================= ABOUT ME + PIKACHU ================= -->
 
-<table>
-<tr>
-<td width="60%" valign="center">
+<!-- ================= CENTERED ABOUT ME + PIKACHU ================= -->
 
-<h2>🧑‍💻 About Me</h2>
+<div align="center">
+  <table width="750">
+    <tr>
+      <td width="60%" valign="middle">
 
-- 🎓 BCA Student
-- 🐍 Interested in Python Development
-- 🤖 Exploring Machine Learning and Artificial Intelligence
-- 🧠 Learning LLMs, RAG and LangChain
-- 🚀 Building real-world projects
-- 📚 Always learning and exploring new technologies
+        <h2 align="center">🧑‍💻 About Me</h2>
 
-</td>
+        - 🎓 BCA Student
+        - 🐍 Interested in Python Development
+        - 🤖 Exploring Machine Learning and AI
+        - 🧠 Learning LLMs, RAG and LangChain
+        - 🚀 Building real-world projects
+        - 📚 Always learning new technologies
 
-<td width="40%" align="center" valign="center">
+      </td>
 
-<img width="240" alt="Pikachu"
-src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
-
-</td>
-</tr>
-</table>
+      <td width="40%" align="center" valign="middle">
+        <img width="240"
+          src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b"
+          alt="Pikachu"/>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
+
 
 <!-- ================= TECH STACK ================= -->
 
