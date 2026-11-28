@@ -1,12 +1,8 @@
 
 
 <!-- Pixel Art Video Banner -->
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/c73a3591-6c22-4132-b8d9-d1f78277c5e1"
-         controls
-         width="100%">
-  </video>
-</p>
+<img width="800" height="450" alt="1654787841-1654787841-pc-pixel-room-live-wallpaper-free-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/afb433d1-1de9-4fa8-aba6-58ed704b48ad" />
+
 
 
 <!-- ================= TYPING ANIMATION ================= -->
