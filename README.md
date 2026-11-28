@@ -3,7 +3,11 @@
 
 <!-- Pixel Art Video Banner -->
 <p align="center">
-  <img width="800" height="450" alt="1654787841-1654787841-pc-pixel-room-live-wallpaper-free-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/afb433d1-1de9-4fa8-aba6-58ed704b48ad" />
+  <img
+    src="https://github.com/user-attachments/assets/afb433d1-1de9-4fa8-aba6-58ed704b48ad"
+    width="100%"
+    alt="Pixel Art Room"
+  />
 </p>
 
 
@@ -26,7 +30,7 @@
 
 <table>
 <tr>
-<td width="75%" valign="center">
+<td width="60%" valign="center">
 
 <h2>🧑‍💻 About Me</h2>
 
@@ -39,26 +43,23 @@
 
 </td>
 
-<td width="75%" align="center" valign="center">
+<td width="40%" align="center" valign="center">
 
-<img width="300" alt="Pikachu" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
+<img width="240" alt="Pikachu"
+src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
 
 </td>
 </tr>
 </table>
 
----
-
 
 <!-- ================= TECH STACK ================= -->
 
-<h2 align="left">⚡ Tech Stack</h2>
+<h2 align="center">⚡ Tech Stack</h2>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css,flask,fastapi,mysql,git,github,vscode&theme=dark" />
 </p>
-
----
 
 <!-- ================= GITHUB STATS ================= -->
 
