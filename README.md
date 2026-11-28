@@ -1,5 +1,6 @@
 
 
+
 <!-- Pixel Art Video Banner -->
 <p align="center">
   <img width="800" height="450" alt="1654787841-1654787841-pc-pixel-room-live-wallpaper-free-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/afb433d1-1de9-4fa8-aba6-58ed704b48ad" />
@@ -21,6 +22,8 @@
 </p>
 
 ---
+
+<img width="500" height="500" alt="3987" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
 
 <!-- ================= ABOUT ME ================= -->
 
