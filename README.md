@@ -21,13 +21,14 @@
   <img src="https://komarev.com/ghpvc/?username=LeoWretch&label=Profile%20Views&color=00d9ff&style=flat"/>
 </p>
 
----
 
-<img width="350" height="350" alt="3987" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
+<!-- ================= ABOUT ME + PIKACHU ================= -->
 
-<!-- ================= ABOUT ME ================= -->
+<table>
+<tr>
+<td width="60%" valign="center">
 
-<h2 align="left">🧑‍💻 About Me</h2>
+<h2>🧑‍💻 About Me</h2>
 
 - 🎓 BCA Student
 - 🐍 Interested in Python Development
@@ -36,7 +37,18 @@
 - 🚀 Building real-world projects
 - 📚 Always learning and exploring new technologies
 
+</td>
+
+<td width="40%" align="center" valign="center">
+
+<img width="280" alt="Pikachu" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
+
+</td>
+</tr>
+</table>
+
 ---
+
 
 <!-- ================= TECH STACK ================= -->
 
