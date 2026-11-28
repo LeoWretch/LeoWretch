@@ -29,30 +29,25 @@
 
 <!-- ================= CENTERED ABOUT ME + PIKACHU ================= -->
 
-<div align="center">
-  <table width="750">
-    <tr>
-      <td width="60%" valign="middle">
 
-        <h2 align="center">🧑‍💻 About Me</h2>
-
-        - 🎓 BCA Student
-        - 🐍 Interested in Python Development
-        - 🤖 Exploring Machine Learning and AI
-        - 🧠 Learning LLMs, RAG and LangChain
-        - 🚀 Building real-world projects
-        - 📚 Always learning new technologies
-
-      </td>
-
-      <td width="40%" align="center" valign="middle">
-        <img width="240"
-          src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b"
-          alt="Pikachu"/>
-      </td>
-    </tr>
-  </table>
-</div>
+<table align="center" border="0">
+  <tr>
+    <td width="400" valign="middle">
+      <h2 align="center">🧑‍💻 About Me</h2>
+      <p>
+        🎓 BCA Student<br/>
+        🐍 Interested in Python Development<br/>
+        🤖 Exploring Machine Learning and AI<br/>
+        🧠 Learning LLMs, RAG and LangChain<br/>
+        🚀 Building real-world projects<br/>
+        📚 Always learning new technologies
+      </p>
+    </td>
+    <td width="280" align="center" valign="middle">
+      <img width="240" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" alt="Pikachu"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
