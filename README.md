@@ -39,9 +39,9 @@
 
 </td>
 
-<td width="40%" align="center" valign="center">
+<td width="75%" align="center" valign="center">
 
-<img width="280" alt="Pikachu" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
+<img width="300" alt="Pikachu" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
 
 </td>
 </tr>
