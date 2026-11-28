@@ -26,7 +26,7 @@
 
 <table>
 <tr>
-<td width="60%" valign="center">
+<td width="75%" valign="center">
 
 <h2>🧑‍💻 About Me</h2>
 
