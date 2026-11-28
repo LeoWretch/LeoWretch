@@ -46,7 +46,7 @@
 
 <td width="40%" align="center" valign="middle">
 
-<img width="240" alt="Pikachu"
+<img width="280" alt="Pikachu"
 src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
 
 </td>
