@@ -23,7 +23,7 @@
 
 ---
 
-<img width="500" height="500" alt="3987" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
+<img width="350" height="350" alt="3987" src="https://github.com/user-attachments/assets/a391d469-f31d-4bbb-83d4-26d951e3c83b" />
 
 <!-- ================= ABOUT ME ================= -->
 
